@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+.env.*
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# PyInstaller build artifacts
+build/
+dist/
+
+# Local runtime config & user profiles
+config.json
+dictionary.json
+profiles/
